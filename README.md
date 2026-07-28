@@ -1,16 +1,3 @@
-Here are a few repository title options, followed by a comprehensive `README.md` file that omits the specific project name and integrates the radial testing files as requested.
-
-### Suggested GitHub Repository Titles
-
-* `UWB-RTLS-ESP32`
-* `ESP32-DWM3000-2D-Positioning`
-* `UWB-Real-Time-Localization-System`
-
----
-
-### `README.md` Draft
-
-```markdown
 # UWB-Based Real-Time Object Localization & Tracking System
 
 ## 📖 Overview
